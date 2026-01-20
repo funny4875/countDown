@@ -1,0 +1,16 @@
+{
+  "name": "countDown",
+  "version": "1.0.0",
+  "description": "一個簡單的倒數計時網頁應用",
+  "main": "index.html",
+  "scripts": {
+    "deploy": "echo 'Deploy to GitHub Pages'",
+    "start": "open index.html"
+  },
+  "keywords": [
+    "countdown",
+    "timer"
+  ],
+  "author": "",
+  "license": "MIT"
+}
