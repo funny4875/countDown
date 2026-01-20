@@ -84,3 +84,4 @@ function startCountdown() {
 
 // 頁面加載時初始化
 window.addEventListener('load', init);
+
